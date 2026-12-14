@@ -57,63 +57,63 @@ The market is **concentrated at the enterprise tier**—where entrenched suites 
 
 ## 🔓 Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[n8n](https://github.com/n8n-io/n8n)** <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="GitHub stars"></a>  
+- **[n8n](https://github.com/n8n-io/n8n)** <a href="https://github.com/n8n-io/n8n/stargazers"><img src="https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white" alt="GitHub_Stars"></a>  
   Workflow automation engine for routing purchase intake requests across Slack/Teams, triggering Finance/Legal sign-offs, and syncing approved expenses to ERPs.
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** <a href="https://github.com/nocodb/nocodb/stargazers"><img src="https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white" alt="GitHub stars"></a>  
+- **[NocoDB](https://github.com/nocodb/nocodb)** <a href="https://github.com/nocodb/nocodb/stargazers"><img src="https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source no-code relational database workspace for building custom vendor intake portals, SaaS renewal calendars, and procurement approval matrices.
 
-- **[Odoo (Expenses, Purchase & Accounting)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub stars"></a>  
+- **[Odoo (Expenses, Purchase & Accounting)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub_Stars"></a>  
   Modular open-source business suite offering mobile OCR receipt capture, multi-level manager expense approvals, purchase order 3-way matching, and vendor bill automation.
 
-- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** <a href="https://github.com/paperless-ngx/paperless-ngx/stargazers"><img src="https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white" alt="GitHub stars"></a>  
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** <a href="https://github.com/paperless-ngx/paperless-ngx/stargazers"><img src="https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white" alt="GitHub_Stars"></a>  
   Self-hosted OCR document management system using Tesseract and ML auto-tagging to archive, index, and audit vendor invoices, tax receipts, and contracts.
 
-- **[ERPNext (Frappe Buying, Expenses & Accounting)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub stars"></a>  
+- **[ERPNext (Frappe Buying, Expenses & Accounting)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub_Stars"></a>  
   Full-featured open-source ERP supporting purchase requisitions, supplier quotations, purchase orders, employee expense claims, cost-center budgets, and double-entry AP.
 
-- **[Appsmith](https://github.com/appsmithorg/appsmith)** <a href="https://github.com/appsmithorg/appsmith/stargazers"><img src="https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white" alt="GitHub stars"></a>  
+- **[Appsmith](https://github.com/appsmithorg/appsmith)** <a href="https://github.com/appsmithorg/appsmith/stargazers"><img src="https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source low-code internal app builder for creating employee purchase-request portals, budget-check forms, and finance AP approval dashboards.
 
-- **[Actual Budget](https://github.com/actualbudget/actual)** <a href="https://github.com/actualbudget/actual/stargazers"><img src="https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white" alt="GitHub stars"></a>  
+- **[Actual Budget](https://github.com/actualbudget/actual)** <a href="https://github.com/actualbudget/actual/stargazers"><img src="https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white" alt="GitHub_Stars"></a>  
   Local-first, privacy-focused envelope budgeting system ideal for small teams tracking departmental spend caps, recurring SaaS subscriptions, and cash reserves.
 
-- **[Budibase](https://github.com/Budibase/budibase)** <a href="https://github.com/Budibase/budibase/stargazers"><img src="https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white" alt="GitHub stars"></a>  
+- **[Budibase](https://github.com/Budibase/budibase)** <a href="https://github.com/Budibase/budibase/stargazers"><img src="https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source low-code platform for building internal procurement intake forms, budget-check workflows, and finance approval dashboards.
 
-- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** <a href="https://github.com/firefly-iii/firefly-iii/stargazers"><img src="https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white" alt="GitHub stars"></a>  
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** <a href="https://github.com/firefly-iii/firefly-iii/stargazers"><img src="https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white" alt="GitHub_Stars"></a>  
   Self-hosted financial manager featuring automated rule-based transaction categorization, budget envelopes, multi-currency accounts, and detailed spend reports.
 
-- **[Snipe-IT](https://github.com/snipe/snipe-it)** <a href="https://github.com/snipe/snipe-it/stargazers"><img src="https://img.shields.io/github/stars/snipe/snipe-it?style=social&color=white" alt="GitHub stars"></a>  
+- **[Snipe-IT](https://github.com/snipe/snipe-it)** <a href="https://github.com/snipe/snipe-it/stargazers"><img src="https://img.shields.io/github/stars/snipe/snipe-it?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source IT asset and software license management platform helping procurement and finance teams track SaaS seats, hardware lifecycle, and renewal costs.
 
-- **[Lago](https://github.com/getlago/lago)** <a href="https://github.com/getlago/lago/stargazers"><img src="https://img.shields.io/github/stars/getlago/lago?style=social&color=white" alt="GitHub stars"></a>  
+- **[Lago](https://github.com/getlago/lago)** <a href="https://github.com/getlago/lago/stargazers"><img src="https://img.shields.io/github/stars/getlago/lago?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source metering and usage-based billing engine useful for tracking internal departmental chargebacks, SaaS consumption, and vendor usage audits.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** <a href="https://github.com/invoiceninja/invoiceninja/stargazers"><img src="https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white" alt="GitHub stars"></a>  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** <a href="https://github.com/invoiceninja/invoiceninja/stargazers"><img src="https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source invoicing, expense tracking, and vendor payment management platform with multi-currency support and automated recurring bills.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub stars"></a>  
+- **[Akaunting](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub_Stars"></a>  
   Free, open-source online accounting and expense management software with vendor bill tracking, employee reimbursement extensions, and multi-currency cash-flow dashboards.
 
-- **[Wallos](https://github.com/ellite/Wallos)** <a href="https://github.com/ellite/Wallos/stargazers"><img src="https://img.shields.io/github/stars/ellite/Wallos?style=social&color=white" alt="GitHub stars"></a>  
+- **[Wallos](https://github.com/ellite/Wallos)** <a href="https://github.com/ellite/Wallos/stargazers"><img src="https://img.shields.io/github/stars/ellite/Wallos?style=social&color=white" alt="GitHub_Stars"></a>  
   Self-hosted open-source subscription and recurring SaaS spend tracker monitoring vendor renewal dates, multi-currency billing cycles, and department software costs.
 
-- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** <a href="https://github.com/Dolibarr/dolibarr/stargazers"><img src="https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white" alt="GitHub stars"></a>  
+- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** <a href="https://github.com/Dolibarr/dolibarr/stargazers"><img src="https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white" alt="GitHub_Stars"></a>  
   Lightweight, modular open-source ERP supporting employee expense reports, supplier purchase orders, approval workflows, and bank reconciliation.
 
-- **[Baserow](https://github.com/bram2w/baserow)** <a href="https://github.com/bram2w/baserow/stargazers"><img src="https://img.shields.io/github/stars/bram2w/baserow?style=social&color=white" alt="GitHub stars"></a>  
+- **[Baserow](https://github.com/bram2w/baserow)** <a href="https://github.com/bram2w/baserow/stargazers"><img src="https://img.shields.io/github/stars/bram2w/baserow?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source no-code database platform for building custom vendor intake trackers, SaaS renewal calendars, and procurement approval workflows.
 
-- **[Expensify App (NewDot)](https://github.com/Expensify/App)** <a href="https://github.com/Expensify/App/stargazers"><img src="https://img.shields.io/github/stars/Expensify/App?style=social&color=white" alt="GitHub stars"></a>  
+- **[Expensify App (NewDot)](https://github.com/Expensify/App)** <a href="https://github.com/Expensify/App/stargazers"><img src="https://img.shields.io/github/stars/Expensify/App?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source cross-platform client powering Expensify's chat-centric expense tracking, receipt scanning, split-bill workflows, and reimbursement requests.
 
-- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** <a href="https://github.com/bigcapitalhq/bigcapital/stargazers"><img src="https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white" alt="GitHub stars"></a>  
+- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** <a href="https://github.com/bigcapitalhq/bigcapital/stargazers"><img src="https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white" alt="GitHub_Stars"></a>  
   Modern open-source core accounting and financial reporting platform featuring double-entry general ledger, vendor bills, expense categorization, and cash-flow statements.
 
-- **[Formance Ledger](https://github.com/formancehq/ledger)** <a href="https://github.com/formancehq/ledger/stargazers"><img src="https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white" alt="GitHub stars"></a>  
+- **[Formance Ledger](https://github.com/formancehq/ledger)** <a href="https://github.com/formancehq/ledger/stargazers"><img src="https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source programmable financial ledger built for tracking real-time departmental spend wallets, virtual card authorizations, and multi-currency sub-ledgers.
 
 ### 🧩 Frameworks for Building Custom Systems
