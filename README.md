@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Ramp](https://ramp.com)**  
-
-  All-in-one corporate card, expense management, bill pay, and procurement automation platform engineered to cut SaaS and vendor spend with AI policy enforcement.
-
-
-
-- **[Brex](https://brex.com)**  
-
-  Global corporate spend platform uniting high-limit corporate cards, automated expense compliance, travel booking, and multi-entity accounts payable.
-
-
-
-- **[Rippling Spend Management](https://rippling.com)**  
-
-  Unified corporate cards, expense reimbursements, and bill pay natively connected to Rippling HRIS so department, role, and location changes automatically update spend limits.
-
-
-
-- **[Coupa](https://coupa.com)**  
-
-  Enterprise Business Spend Management (BSM) suite covering strategic sourcing, purchase order intake, supplier risk, invoicing, and treasury spend analytics.
-
-
-
-- **[Airbase (by Paylocity)](https://airbase.com)**  
-
-  Comprehensive procure-to-pay platform combining guided procurement intake, virtual cards, employee expense management, and automated AP bill approvals.
-
-
-
-- **[BILL Spend & Expense (formerly Divvy)](https://bill.com)**  
-
-  Proactive budget-enforced corporate card and expense tracking platform allowing finance teams to allocate real-time departmental funds before spend occurs.
-
-
-
-- **[Zip](https://ziphq.com)**  
-
-  Leading procurement intake and orchestration platform centralizing vendor requests, IT/security/legal approval workflows, and SaaS renewal management.
-
-
-
-- **[Spendesk](https://spendesk.com)**  
-
-  European-focused 7-in-1 spend management platform integrating smart corporate cards, invoice processing, expense claims, and automated VAT/accounting reconciliation.
-
-
-
-- **[Navan (formerly TripActions)](https://navan.com)**  
-
-  Unified corporate travel management and automated expense platform featuring real-time policy controls, virtual cards, and instant receipt reconciliation.
-
-
-
-- **[Expensify](https://expensify.com)**  
-
-  Receipt scanning, employee expense reporting, corporate card reconciliation, and global reimbursement platform for SMBs and distributed teams.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits | Valuation / Market Cap |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Rippling Spend Management](https://rippling.com)** | Unified corporate cards, expense reimbursements, and bill pay natively connected to Rippling HRIS so department, role, and location changes automatically update spend limits. | ~$8/user/mo (Core HRIS) + ~$35–$40/mo base fee + ~$14/user/mo (Spend add-on) | No free tier or self-serve free trial (sales demo only) | $16.8B (Series G, May 2025; >$1B ARR) |
+| **[Ramp](https://ramp.com)** | All-in-one corporate card, expense management, bill pay, and procurement automation platform engineered to cut SaaS and vendor spend with AI policy enforcement. | $0/user/mo (Free); Ramp Plus at $15/user/mo + platform fee | Free forever ($0/user/mo): unlimited virtual/physical cards, basic OCR/reimbursements, AP, QuickBooks/Xero sync | ~$13B–$15B+ (Private valuation) |
+| **[Coupa](https://coupa.com)** | Enterprise Business Spend Management (BSM) suite covering strategic sourcing, purchase order intake, supplier risk, invoicing, and treasury spend analytics. | Starts at ~$2,500/mo ($30,000/yr) for entry-level; median deal ~$94,000/yr | No free tier or self-serve free trial (sales demo only) | $8.0B (Thoma Bravo buyout, 2023) |
+| **[Navan (formerly TripActions)](https://navan.com)** | Unified corporate travel management and automated expense platform featuring real-time policy controls, virtual cards, and instant receipt reconciliation. | $0/mo core self-serve tier (travel commissions & interchange); Enterprise custom quote | Free forever core travel & expense tier for SMBs; no separate time-locked free trial | ~$7.1B–$8.8B market cap (NASDAQ: NAVN) |
+| **[BILL Spend & Expense (formerly Divvy)](https://bill.com)** | Proactive budget-enforced corporate card and expense tracking platform allowing finance teams to allocate real-time departmental funds before spend occurs. | $0/user/mo (monetized via card interchange fees) | Free forever ($0/user/mo): unlimited virtual cards, physical cards, expense reports, real-time budget controls | ~$5.3B–$5.5B market cap (NYSE: BILL) |
+| **[Brex](https://brex.com)** | Global corporate spend platform uniting high-limit corporate cards, automated expense compliance, travel booking, and multi-entity accounts payable. | $0/user/mo (Essentials); Brex Premium at $12/user/mo | Free forever Essentials ($0/user/mo): 1 local card program, up to 2 entities (1 global), AI rules, standard accounting sync | $5.15B (Capital One acquisition, 2026; $700M ARR) |
+| **[Zip](https://ziphq.com)** | Leading procurement intake and orchestration platform centralizing vendor requests, IT/security/legal approval workflows, and SaaS renewal management. | Starts at ~$26,500–$75,000+/yr (custom quote based on seats & modules) | No free tier or self-serve free trial (sales demo only) | $1B+ (Unicorn private valuation) |
+| **[Spendesk](https://spendesk.com)** | European-focused 7-in-1 spend management platform integrating smart corporate cards, invoice processing, expense claims, and automated VAT/accounting reconciliation. | Average ~$7,600/yr (fixed monthly platform fee + variable transaction fees) | No free tier or self-serve free trial (sales demo only) | ~$1.1B–$1.14B (Private valuation) |
+| **[Airbase (by Paylocity)](https://airbase.com)** | Comprehensive procure-to-pay platform combining guided procurement intake, virtual cards, employee expense management, and automated AP bill approvals. | Custom quote-based SaaS subscription (mid-market 100–5,000 employees) | No free tier or self-serve free trial (sales demo only) | $325M (Acquired by Paylocity, Oct 2024) |
+| **[Expensify](https://expensify.com)** | Receipt scanning, employee expense reporting, corporate card reconciliation, and global reimbursement platform for SMBs and distributed teams. | $0/member/mo (Submit); Collect at $5/member/mo; Control at $9/active member/mo | Free forever Submit ($0/mo): individual receipt scanning, mileage & basic reports (no company approvals/accounting sync) | ~$130M–$160M market cap (NASDAQ: EXFY) |
 
 
 
